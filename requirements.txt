@@ -1,0 +1,8 @@
+streamlit
+fastapi
+uvicorn
+torch
+transformers
+numpy
+pandas
+scikit-learn
