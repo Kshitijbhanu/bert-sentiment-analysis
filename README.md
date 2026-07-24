@@ -25,13 +25,13 @@ The project includes:
 
 ```text
 .
-├── bert_sentiment_detection_model/
+├── bert_sentiment.ipynb
 ├── streamlit_app.py
 ├── fastapi_app.py
 ├── logger.py
 ├── requirements.txt
 ├── Dockerfile.streamlit
-├── Dockerfile.fastapi
+├── Dockerfile.api
 └── README.md
 ```
 
